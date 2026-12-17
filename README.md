@@ -1,8 +1,8 @@
 # Sleepy Owl Barista
 
-[![make.fun](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db.svg)](https://make.fun/competitions/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
-[![rank](https://make.fun/badge/funtoons/sleepy-owl-barista-20261217-v1/rank.svg)](https://make.fun/competitions/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
-[![reward](https://make.fun/badge/funtoons/sleepy-owl-barista-20261217-v1/reward.svg)](https://make.fun/competitions/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![rank](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/funtoons/sleepy-owl-barista-20261217-v1/rank.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/funtoons/sleepy-owl-barista-20261217-v1/reward.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 
 A tiny sleepy owl barista in a cozy morning cafe apron, one eye half-shut and
 feathers ruffled, pours steamed milk into a big ceramic mug and reveals a
